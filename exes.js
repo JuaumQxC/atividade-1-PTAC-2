@@ -1,3 +1,4 @@
+import { useState } from 'react'
 // exercício 1
  produtos = [
     { id: 1, nome: 'Caneta', preco: 2.5 }, 
@@ -37,3 +38,13 @@ async function mostrarProduto() {
 }
 
 mostrarProduto()
+
+// exercicio 5
+
+function App() {
+  const [usuarios] = useState([
+    { id: 1, nome: 'Ana',  idade: 20 },
+    { id: 2, nome: 'Beto', idade: 17 },
+    { id: 3, nome: 'Caio', idade: 22 }
+  ])
+}
